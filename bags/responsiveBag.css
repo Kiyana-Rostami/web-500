@@ -1,0 +1,143 @@
+
+
+
+/* ========== MOBILE (max-width: 480px) ========== */
+@media (max-width: 480px) {
+
+    /* ====== HEADER  ====== */
+    .gucci-header {
+        padding: 0.8rem 1rem;
+        gap: 1rem;
+    }
+
+    .left-text {
+        font-size: 0.7rem;
+        letter-spacing: 1px;
+    }
+
+    .logo-center {
+        font-size: 1.6rem;
+    }
+
+    .right-icons {
+        gap: 0.8rem;
+    }
+
+    .right-icons i {
+        font-size: 1rem;
+    }
+
+    .menu-btn {
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+    }
+
+    .side-menu {
+        width: 240px;
+        padding: 1.5rem;
+    }
+
+    .menu-list a {
+        font-size: 1.1rem;
+    }
+    .hero {
+        height: 70vh;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+
+    #bags-container {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 20px;
+        padding: 20px;
+        background: radial-gradient(circle at center, #0F3D3E 0%, #062726 40%, #000 100%);
+    }
+
+    .product-card {
+        flex: 0 0 75%;
+        scroll-snap-align: start;
+        border-radius: 12px;
+        background: #0d0d0d;
+        border: 1px solid rgba(212, 175, 55, 0.25);
+        box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+    }
+
+    .product-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    }
+
+    .hero-content {
+        padding: 10px 12px;
+        text-align: left;
+    }
+
+    .hero-content h3 {
+        font-size: 0.9rem;
+        color: #d4af37;
+        text-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+    }
+
+    .hero-content p {
+        font-size: 0.85rem;
+        color: #c5a24a;
+    }
+
+    #bags-container::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    #bags-container::-webkit-scrollbar-thumb {
+        background: linear-gradient(90deg, #d4af37, #0F3D3E);
+        border-radius: 10px;
+    }
+
+    #bags-container::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    .lux-footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+        padding: 2rem 1rem;
+    }
+
+    .footer-brand,
+    .footer-links,
+    .footer-social {
+        width: 100%;
+    }
+
+    .footer-logo {
+        font-size: 1.8rem;
+    }
+
+    .footer-links h4,
+    .footer-social h4 {
+        font-size: 1rem;
+    }
+
+    .footer-links a {
+        font-size: 0.9rem;
+    }
+
+    .footer-bottom {
+        font-size: 0.8rem;
+    }
+}

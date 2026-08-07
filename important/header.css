@@ -1,0 +1,124 @@
+/* ====== HEADER BASE ====== */
+.gucci-header {
+    padding: 1.2rem 2rem;
+    background: #0A0A0A;
+    color: #F8F4E3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #0B3B2E;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+/* ====== LEFT TEXT ====== */
+.left-text {
+    font-size: 1rem;
+    letter-spacing: 2px;
+    color: #D4AF37;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+/* ====== CENTER LOGO ====== */
+.logo-center {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #D4AF37;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+}
+
+/* ====== RIGHT ICONS ====== */
+.right-icons {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.right-icons i {
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.right-icons i:hover {
+    color: #D4AF37;
+    transform: scale(1.15);
+}
+
+/* ====== MENU BOX ====== */
+.menu-box {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.menu-box span {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.menu-box:hover {
+    color: #D4AF37;
+    transform: translateY(-2px);
+}
+
+
+/* side menu */
+.menu-btn {
+    font-family: 'Cinzel', serif;
+    color: #C5A24A;
+    cursor: pointer;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.side-menu {
+    position: fixed;
+    top: 0;
+    right: -320px;
+    width: 320px;
+    height: 100vh;
+    background: #0A0A0A;
+    border-left: 2px solid #0B3B2E;
+    padding: 2rem;
+    transition: 0.4s ease;
+    z-index: 999;
+}
+
+.side-menu.open {
+    right: 0;
+}
+
+.close-btn {
+    font-size: 2.5rem;
+    color: #C5A24A;
+    cursor: pointer;
+    text-align: right;
+    margin-bottom: 2rem;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-list li {
+    margin: 1.5rem 0;
+}
+
+.menu-list a {
+    color: #EDE9D5;
+    font-size: 1.3rem;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    transition: 0.3s ease;
+}
+
+.menu-list a:hover {
+    color: #C5A24A;
+    letter-spacing: 2px;
+}

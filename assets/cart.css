@@ -1,0 +1,121 @@
+/* ====== LUXURY ROOT COLORS ====== */
+:root {
+    --lux-black: #0a0a0a;
+    --lux-gold: #d4af37;
+    --lux-green: #0F3D3E;
+    --lux-white: #ffffff;
+    --lux-glow: rgba(212, 175, 55, 0.35);
+}
+
+/* ===== CART CONTAINER ===== */
+#cart-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ===== CART CARD ===== */
+.cart-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--lux-black);
+    padding: 15px 20px;
+    border-radius: 12px;
+    border: 2px solid var(--lux-gold);
+    box-shadow: 0 4px 15px var(--lux-glow);
+    transition: 0.3s;
+    color: var(--lux-white);
+}
+
+.cart-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px var(--lux-gold);
+}
+
+/* ===== IMAGE ===== */
+.cart-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid var(--lux-gold);
+}
+
+/* ===== TEXT ===== */
+.cart-card h3 {
+    flex: 1;
+    margin-left: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    color: var(--lux-gold);
+}
+
+.cart-card p {
+    margin-right: 1rem;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    color: var(--lux-white);
+}
+
+/* ===== COUNT BOX ===== */
+.count-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.count-box button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: var(--lux-gold);
+    color: var(--lux-black);
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.count-box button:hover {
+    background: var(--lux-white);
+}
+
+.count-box span {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--lux-gold);
+}
+
+/* ===== REMOVE BUTTON ===== */
+.remove {
+    background: transparent;
+    border: 2px solid #ff4d4d;
+    padding: 8px 14px;
+    margin-left: 1rem;
+    border-radius: 8px;
+    color: #ff4d4d;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.remove:hover {
+    background: #ff4d4d;
+    color: var(--lux-black);
+}
+
+/* ===== TOTAL PRICE ===== */
+#total-price {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: var(--lux-gold);
+}

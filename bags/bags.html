@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiyana Rostami</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/responsive.css">
+    <link rel="stylesheet" href="../important/header.css">
+    <link rel="stylesheet" href="../important/footer.css">
+    <link rel="stylesheet" href="../assets/main.css">
+    <link rel="stylesheet" href="bags.css">
+    <link rel="stylesheet" href="responsiveBag.css">
+    <link rel="stylesheet" href="../cart.html">
+    <script src="Bags.js" defer></script>
+    <script src="../js/sideMenu.js"></script>
+
+
+</head>
+
+<body>
+
+    <!-- /* ====== HEADER ====== */ -->
+    <header class="gucci-header">
+        <div class="left-text">Exclusive Edition</div>
+
+        <div class="logo-center"><a href="../index.html">G</a></div>
+        <div class="right-icons">
+            <a href="../favorite.html"><i class="fa-solid fa-heart"></i></a>
+            <a href="../cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+            <div class="menu-box">
+                <i class="fa-solid fa-bars"></i>
+                <div class="menu-btn" onclick="openMenu()">MENU</div>
+            </div>
+        </div>
+    </header>
+    <!-- /* ====== SIDE MENU ======  -->
+    <div id="sideMenu" class="side-menu">
+        <div class="close-btn" onclick="closeMenu()">×</div>
+        <ul class="menu-list">
+            <li><a href="bags.html">Bags</a></li>
+            <li><a href="../women/women.html">Women</a></li>
+
+        </ul>
+    </div>
+
+    <!-- /* ====== BAGS HERO ======  -->
+    <section class="hero">
+        <img src="../images/5.avif" alt="bags hero" class="bag_hero">
+        <div class="hero-content">
+            <h1>Timeless Luxury</h1>
+            <p>Crafted for everyday luxury, Gucci designer handbags blend sophistication and flair.</p>
+        </div>
+    </section>
+
+
+    <!-- /* ====== BAGS COLOR FILTER ======  -->
+    <div class="filter-section">
+        <button class="filter-btn" data-color="all">All</button>
+        <button class="filter-btn" data-color="cream">Cream</button>
+        <button class="filter-btn" data-color="black">Black</button>
+        <button class="filter-btn" data-color="blue">Blue</button>
+        <button class="filter-btn" data-color="pink">Pink</button>
+    </div>
+
+    <!-- /* ====== BAGS CARDS TOP ======  -->
+    <div id="bags-container"></div>
+
+    <!-- ====== MODEL SECTION ====== -->
+    <section class="model-section">
+        <div class="model-content">
+            <h2>The New Collection</h2>
+            <p>
+                Elevate your style with timeless luxury pieces, crafted for bold and confident women.
+            </p>
+            <button class="model-btn">Discover More</button>
+        </div>
+
+        <div class="model-image-wrapper">
+            <img src="../images/section1.png" alt="Luxe model in hallway">
+        </div>
+    </section>
+   
+    <!-- /* ======FOOTER ======  -->
+    <footer class="lux-footer">
+
+        <div class="footer-brand">
+            <h2 class="footer-logo">LUXE</h2>
+            <p>Your gateway to timeless fashion and modern luxury.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="../index.html">Home</a>
+            <a href="./bags.html">Bags</a>
+            <a href="../women/women.html">Women</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Support</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">FAQ</a>
+        </div>
+
+        <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="icons">
+                <span>Instagram</span>
+                <span>Twitter</span>
+                <span>TikTok</span>
+            </div>
+        </div>
+
+    </footer>
+
+    <div class="footer-bottom">
+        <p>© 2026 LUXE Fashion. All Rights Reserved.</p>
+    </div>
+
+</body>
+
+</html>

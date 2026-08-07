@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiyana Rostami</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/responsive.css">
+    <link rel="stylesheet" href="important/header.css">
+    <link rel="stylesheet" href="important/footer.css">
+    <link rel="stylesheet" href="assets/home.css">
+    <link rel="stylesheet" href="assets/responsive.css">
+    <link rel="stylesheet" href="assets/main.css">
+    <script src="js/sideMenu.js" defer></script>
+</head>
+
+<body>
+    <!-- /* ====== HEADER ====== */ -->
+    <header class="gucci-header">
+        <div class="left-text">Exclusive Edition</div>
+
+        <div class="logo-center"><a href="index.html">G</a></div>
+        <div class="right-icons">
+            <a href="favorite.html"><i class="fa-solid fa-heart"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+            <div class="menu-box">
+                <i class="fa-solid fa-bars"></i>
+                <div class="menu-btn" onclick="openMenu()">MENU</div>
+            </div>
+        </div>
+    </header>
+    <!-- /* ====== SIDE MENU ======  -->
+    <div id="sideMenu" class="side-menu">
+
+        <div class="close-btn" onclick="closeMenu()">×</div>
+
+        <ul class="menu-list">
+            <li><a href="bags/bags.html">Bags</a></li>
+            <li><a href="women/women.html">Women</a></li>
+
+        </ul>
+
+    </div>
+
+    <!-- /* ====== HERO ======  -->
+    <section class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="images/main.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-content">
+            <h1>Timeless Luxury</h1>
+            <p>Inspired by the Golden Era of Fashion</p>
+            <button class="hero-btn">Explore Collection</button>
+        </div>
+    </section>
+
+    <!-- /* ====== MAIN SECTION ======  -->
+    <section class="dual-cards">
+
+        <!-- LEFT — WOMEN -->
+        <div class="card-box men-box">
+            <img src="images/2.avif" alt="Men Bags" class="card-img">
+            <div class="card-content">
+                <h3>Men's Bag</h3>
+                <button class="card-btn"><a href="./bags/bags.html"> Shop Now</a></button>
+            </div>
+        </div>
+
+        <!-- RIGHT — MEN -->
+        <div class="card-box women-box">
+            <img src="images/1.avif" alt="Summer Handbag" class="card-img">
+            <div class="card-content">
+                <h3>Summer Handbag</h3>
+                <button class="card-btn"><a href="./bags/bags.html"> Shop Now</a></button>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ==== Model PRODUCTS ==== -->
+    <div class="text-complete">
+        <h1>Complete The Look</h1>
+        <h3>Look INFLUENCER</h3>
+        <p>Explore 8 items from this look</p>
+    </div>
+    <section class="complete-look">
+
+        <!-- LEFT: MODEL IMAGE -->
+        <div class="look-left">
+            <img src="images/pic13.jfif" alt="">
+        </div>
+
+        <!-- RIGHT: SCROLLABLE OUTFIT ITEMS -->
+        <div class="look-right">
+            <div class="look-items">
+                <div class="look-item">
+                    <img src="images/pic14.webp" alt="">
+                    <p class="item-name">Leather Mini Skirt</p>
+                    <p class="item-price">$8,500</p>
+                </div>
+                <div class="look-item">
+                    <img src="images/pic16.avif" alt="">
+                    <p class="item-name">Silk crἑpe de chine shirt</p>
+                    <p class="item-price">$2,200</p>
+                </div>
+                <div class="look-item">
+                    <img src="images/pic17.avif" alt="">
+                    <p class="item-name">Floral mofti brooch</p>
+                    <p class="item-price">$3,500</p>
+                </div>
+                <div class="look-item">
+                    <img src="images/pic18.webp" alt="">
+                    <p class="item-name">Gucci crest signed ring</p>
+                    <p class="item-price">$520</p>
+                </div>
+                <div class="look-item">
+                    <img src="images/pic19.avif" alt="">
+                    <p class="item-name">Leather bomber jacket</p>
+                    <p class="item-price">price upon request</p>
+                </div>
+                <div class="look-item">
+                    <img src="images/pic20.jpg" alt="">
+                    <p class="item-name">fine knit wool sweater with web</p>
+                    <p class="item-price">$1,600</p>
+                </div>
+                <div class="look-item">
+                    <img src="images/pic21.avif" alt="">
+                    <p class="item-name">Women's vittoria Python pump</p>
+                    <p class="item-price">$1,600</p>
+                </div>
+                <div class="look-item">
+                    <img src="images/pic22.avif" alt="">
+                    <p class="item-name">Square frame sunglasses</p>
+                    <p class="item-price">$545</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- /* ====== CARD SECTION ======  -->
+    <section class="luxury-highlights">
+
+        <div class="highlight-card" onclick="location.href='belt.html'">
+            <img src="images/cardSection.avif" alt="Black Belt" class="highlight-img">
+            <h4>Luxury Necklace</h4>
+        </div>
+
+        <div class="highlight-card" onclick="location.href='bag.html'">
+            <img src="images/cardSection1.avif" alt="White & Black Bag" class="highlight-img">
+            <h4>Signature Bag</h4>
+        </div>
+
+        <div class="highlight-card" onclick="location.href='necklace.html'">
+            <img src="images/cardSection2.avif" alt="Luxury Necklace" class="highlight-img">
+            <h4> Black Belt</h4>
+        </div>
+
+    </section>
+
+    <!-- /* ====== JOIN SECTION ======  -->
+    <section class="join-section">
+        <h2 class="join-title">Join the World of Timeless Luxury</h2>
+
+        <p class="join-subtext">
+            Sign up to receive updates on new collections, exclusive drops, and upcoming events.
+        </p>
+
+        <div class="email-box">
+            <input type="email" placeholder="Enter your email">
+            <button>Join Now</button>
+        </div>
+    </section>
+
+    <!-- /* ======FOOTER ======  -->
+    <footer class="lux-footer">
+
+        <div class="footer-brand">
+            <h2 class="footer-logo">LUXE</h2>
+            <p>Your gateway to timeless fashion and modern luxury.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="bags/bags.html">Bags</a>
+            <a href="./women/women.html">Women</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Support</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">FAQ</a>
+        </div>
+
+        <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="icons">
+                <span>Instagram</span>
+                <span>Twitter</span>
+                <span>TikTok</span>
+            </div>
+        </div>
+
+    </footer>
+
+    <div class="footer-bottom">
+        <p>© 2026 LUXE Fashion. All Rights Reserved.</p>
+    </div>
+
+
+
+
+</body>
+
+</html>

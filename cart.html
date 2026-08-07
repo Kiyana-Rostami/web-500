@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart</title>
+
+    <link rel="stylesheet" href="./assets/cart.css">
+    <link rel="stylesheet" href="important/footer.css">
+    <link rel="stylesheet" href="important/header.css">
+    <link rel="stylesheet" href="assets/main.css">
+    <link rel="stylesheet" href="bags/bags.css">
+    <link rel="stylesheet" href="women/women.css">
+    <link rel="stylesheet" href="assets/home.css">
+    <script src="js/sideMenu.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- /* ====== HEADER ====== */ -->
+    <header class="gucci-header">
+        <div class="left-text">Exclusive Edition</div>
+
+        <div class="logo-center"><a href="index.html">G</a></div>
+        <div class="right-icons">
+            <a href="favorite.html" class="fav-title"><i class="fa_solid fa-heart"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+            <div class="menu-box">
+                <i class="fa-solid fa-bars"></i>
+                <div class="menu-btn" onclick="openMenu()">MENU</div>
+            </div>
+        </div>
+    </header>
+    <!-- /* ====== SIDE MENU ======  -->
+    <div id="sideMenu" class="side-menu">
+        <div class="close-btn" onclick="closeMenu()">×</div>
+        <ul class="menu-list">
+            <li><a href="bags/bags.html">Bags</a></li>
+            <li><a href="women/women.html">Women</a></li>
+
+        </ul>
+    </div>
+    <!-- /* ====== cart ======  -->
+    <div id="cart-container"></div>
+    <h2 id="total-price"></h2>
+
+
+
+    <script>
+        const cart = JSON.parse(localStorage.getItem("cart")) || [];
+        const container = document.getElementById("cart-container");
+        const totalPrice = document.getElementById("total-price");
+
+        function renderCart() {
+            container.innerHTML = "";
+            let total = 0;
+
+            cart.forEach((item, index) => {
+                total += item.price * item.count;
+
+                const card = document.createElement("div");
+                card.classList.add("cart-card");
+
+                card.innerHTML = `
+            <img src="${item.image}">
+            <h3>${item.name}</h3>
+            <p>$${item.price}</p>
+
+            <div class="count-box">
+                <button class="minus">-</button>
+                <span>${item.count}</span>
+                <button class="plus">+</button>
+            </div>
+
+            <button class="remove">Remove</button>
+        `;
+
+                // 
+                card.querySelector(".plus").addEventListener("click", () => {
+                    item.count++;
+                    localStorage.setItem("cart", JSON.stringify(cart));
+                    renderCart();
+                });
+
+                // reduce
+                card.querySelector(".minus").addEventListener("click", () => {
+                    if (item.count > 1) item.count--;
+                    localStorage.setItem("cart", JSON.stringify(cart));
+                    renderCart();
+                });
+
+                // romiving
+                card.querySelector(".remove").addEventListener("click", () => {
+                    cart.splice(index, 1);
+                    localStorage.setItem("cart", JSON.stringify(cart));
+                    renderCart();
+                });
+
+                container.appendChild(card);
+            });
+
+            totalPrice.innerText = `Total: $${total}`;
+        }
+
+        renderCart();
+    </script>
+
+    <!-- /* ======FOOTER ======  -->
+    <footer class="lux-footer">
+
+        <div class="footer-brand">
+            <h2 class="footer-logo">LUXE</h2>
+            <p>Your gateway to timeless fashion and modern luxury.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="bags/bags.html">Bags</a>
+            <a href="./women/women.html">Women</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Support</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">FAQ</a>
+        </div>
+
+        <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="icons">
+                <span>Instagram</span>
+                <span>Twitter</span>
+                <span>TikTok</span>
+            </div>
+        </div>
+
+    </footer>
+
+    <div class="footer-bottom">
+        <p>© 2026 LUXE Fashion. All Rights Reserved.</p>
+    </div>
+
+</body>
+
+</html>

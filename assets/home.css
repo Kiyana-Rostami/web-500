@@ -1,0 +1,334 @@
+/* hero */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    overflow: hidden;
+    background: #0A0A0A
+}
+
+.hero-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(45%) contrast(110%);
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #F8F4E3;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    letter-spacing: 3px;
+    color: #D4AF37;
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+
+.hero-content p {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.hero-btn {
+    margin-top: 2rem;
+    padding: 0.8rem 2rem;
+    background: none;
+    border: 2px solid #D4AF37;
+    color: #F8F4E3;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border-radius: 50px;
+}
+
+.hero-btn:hover {
+    background: #D4AF37;
+    color: #0A0A0A;
+    transform: scale(1.05);
+}
+
+
+/* main section */
+.dual-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 6rem 3rem;
+    background: #0A0A0A;
+}
+
+
+.card-box {
+    position: relative;
+    width: 50%;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 2px solid #0B3B2E;
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(70%);
+    transition: 0.4s ease;
+}
+
+.card-box:hover .card-img {
+    filter: brightness(50%);
+    transform: scale(1.05);
+}
+
+.card-content {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    color: #F8F4E3;
+}
+
+.card-content h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #C5A24A;
+    text-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.card-btn {
+    padding: 0.6rem 1.6rem;
+    background: transparent;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border: 2px solid #C5A24A;
+    color: #EDE9D5;
+}
+
+.card-btn:hover {
+    background: #D4AF37;
+    color: #0A0A0A;
+}
+
+
+/* card section */
+.luxury-highlights {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 6rem 3rem;
+    background: radial-gradient(circle at center,
+            #0F3D3E 0%,
+            #062726 35%,
+            #000000 80%);
+    border-top: 1px solid #D4AF37;
+    border-bottom: 1px solid #D4AF37;
+}
+
+.highlight-card {
+    width: 100%;
+    background: rgba(10, 10, 10, 0.7);
+    border: 1px solid #0B3B2E;
+    border-radius: 18px;
+    padding: 1rem;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.highlight-card:hover {
+    transform: translateY(-8px);
+    border-color: #D4AF37;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.highlight-img {
+    width: 100%;
+    height: 90%;
+    object-fit: contain;
+    background: #0A0A0A;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.highlight-card h4 {
+    margin-top: 1rem;
+    font-size: 1.3rem;
+    color: #C5A24A;
+    letter-spacing: 1px;
+}
+
+/* join section */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap');
+
+.join-section {
+    padding: 5rem 2rem;
+    text-align: center;
+    background: #0A0A0A;
+    border-top: 2px solid #0B3B2E;
+}
+
+.join-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2.6rem;
+    color: #C5A24A;
+    letter-spacing: 3px;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 0 12px rgba(197, 162, 74, 0.3);
+}
+
+.join-subtext {
+    color: #EDE9D5;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 2.5rem auto;
+    line-height: 1.7;
+}
+
+.email-box {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.email-box input {
+    width: 300px;
+    padding: 0.8rem 1rem;
+    border-radius: 50px;
+    border: 2px solid #C5A24A;
+    background: transparent;
+    color: #EDE9D5;
+    font-size: 1rem;
+    outline: none;
+}
+
+.email-box input::placeholder {
+    color: #b8b8b8;
+}
+
+.email-box button {
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px;
+    border: 2px solid #C5A24A;
+    background: #C5A24A;
+    color: #0A0A0A;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.email-box button:hover {
+    background: transparent;
+    color: #C5A24A;
+}
+
+
+/* ===== COMPLETE THE LOOK ===== */
+
+.text-complete {
+    text-align: center;
+    margin: 0;
+    color: #d4af37;
+    width: 100%;
+    padding: 120px 20px;
+    border-top: 1px solid #d4af37;
+    border-bottom: 1px solid #d4af37;
+    text-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+}
+
+.complete-look {
+    display: flex;
+    gap: 40px;
+    padding: 80px 40px;
+    background: radial-gradient(circle at center, #0B3B2E 0%, #000 80%);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+    color: #d4af37;
+    border-radius: 12px;
+}
+
+.look-left {
+    width: 55%;
+}
+
+.look-left img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 0 20px rgba(15, 61, 62, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.look-left img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.4);
+}
+
+.look-right {
+    width: 45%;
+    height: 150vh;
+    overflow-y: scroll;
+    padding-right: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.look-right::-webkit-scrollbar {
+    width: 6px;
+}
+
+.look-right::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #d4af37, #0B3B2E);
+    border-radius: 10px;
+}
+
+.look-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    text-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+}
+
+.look-item img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 0 15px rgba(15, 61, 62, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.look-item img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+}
+
+.item-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin: 5px 0;
+    color: #d4af37;
+    text-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+}
+
+.item-price {
+    font-size: 16px;
+    opacity: 0.9;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    color: #b8b8b8;
+    background: rgba(0, 0, 0, 0.2);
+}
